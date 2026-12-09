@@ -1,0 +1,11 @@
+# Secrets & runtime state
+ai.key
+.env
+*.db
+*.db-shm
+*.db-wal
+*.pid
+*.log
+__pycache__/
+*.pyc
+.DS_Store
